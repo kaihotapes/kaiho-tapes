@@ -43,7 +43,7 @@
 
   function matches(item, f) {
     if (f.q) {
-      const hay = `${item.title} ${item.label}`.toLowerCase();
+      const hay = `${item.title} ${item.label || ""}`.toLowerCase();
       if (!hay.includes(f.q)) return false;
     }
     if (f.genre && !(item.genres || []).includes(f.genre)) return false;
@@ -51,6 +51,19 @@
     if (f.priceFrom != null && (item.price == null || item.price < f.priceFrom)) return false;
     if (f.priceTo != null && (item.price == null || item.price > f.priceTo)) return false;
     return true;
+  }
+
+  function sortItems(items) {
+    const mode = $("sort").value;
+    const byTitle = (a, b) =>
+      (a.title || "").localeCompare(b.title || "", "ru", { sensitivity: "base" });
+    const byAdded = (a, b) =>
+      String(a.added || "").localeCompare(String(b.added || ""));
+    const list = [...items];
+    if (mode === "title-asc") list.sort(byTitle);
+    else if (mode === "added-asc") list.sort((a, b) => byAdded(a, b) || byTitle(a, b));
+    else list.sort((a, b) => byAdded(b, a) || byTitle(a, b));
+    return list;
   }
 
   function coverHtml(item, className = "cover") {
@@ -150,13 +163,14 @@
 
   function apply() {
     const f = filters();
-    render(state.items.filter((item) => matches(item, f)));
+    render(sortItems(state.items.filter((item) => matches(item, f))));
   }
 
   function reset() {
     $("q").value = "";
     $("genre").value = "";
     $("country").value = "";
+    $("sort").value = "added-desc";
     $("priceFrom").value = "";
     $("priceTo").value = "";
     apply();
@@ -165,14 +179,13 @@
   async function init() {
     const res = await fetch("data/catalog.json");
     state.items = await res.json();
-    state.items.sort((a, b) => (a.title || "").localeCompare(b.title || "", "ru", { sensitivity: "base" }));
 
     const genres = uniqueSorted(state.items.flatMap((i) => i.genres || []));
     const countries = uniqueSorted(state.items.map((i) => countryKey(i.country)));
     fillSelect($("genre"), genres);
     fillSelect($("country"), countries);
 
-    for (const id of ["q", "genre", "country", "priceFrom", "priceTo"]) {
+    for (const id of ["q", "genre", "country", "sort", "priceFrom", "priceTo"]) {
       $(id).addEventListener("input", apply);
       $(id).addEventListener("change", apply);
     }

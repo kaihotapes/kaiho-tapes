@@ -69,7 +69,7 @@ Copy and track:
 ### 2. Existing items (id already in catalog.json)
 
 - Update **only** `price` from Notes.
-- Do **not** overwrite `title`, `genres`, `country`, `label`, `listen`, `review`, `image` unless the user explicitly asked to refresh that item.
+- Do **not** overwrite `title`, `added`, `genres`, `country`, `label`, `listen`, `review`, `image` unless the user explicitly asked to refresh that item.
 - If the cover file is missing, re-download it.
 
 ### 3. Removed from "for sale"
@@ -82,7 +82,7 @@ Copy and track:
 
 `GET https://api.discogs.com/releases/{id}`
 
-Map fields using [schema.md](schema.md). Strip Discogs numeric artist suffixes: `Betty (6)` → `Betty`.
+Map fields using [schema.md](schema.md). Strip Discogs numeric artist suffixes: `Betty (6)` → `Betty`. Set `added` to today's date (`YYYY-MM-DD`) for every new item (including manually added non-Discogs rows).
 
 Discogs **release `country` is the edition/label country**, not the artist’s origin. Do not copy it blindly into `country`.
 
@@ -116,6 +116,7 @@ Search the web (do not skip this for new rows):
 ### 6. Write JSON
 
 - Keep the previous order of surviving items; append new ones at the end.
+- Keep `added` for existing rows unchanged; new rows get today's date.
 - Validate every object against [schema.md](schema.md) before writing.
 - Do not deploy or commit unless the user asked.
 

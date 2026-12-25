@@ -25,6 +25,7 @@ Array of objects. Site fields are read in `app.js`.
 |---|---|---|
 | `id` | string | Discogs release id; for non-Discogs cassettes use a stable lowercase slug |
 | `title` | string | `{Artist} - {Release}`. Splits: `A / B - Title`. Compilations: `Various - Title`. Drop `(N)` artist disambiguators |
+| `added` | string | Date added to catalog, `YYYY-MM-DD` (site sorts by it, newest first) |
 | `discogs` | string \| null | Canonical release URL from API `uri`; `null` if the cassette is not on Discogs |
 | `genres` | string[] | lowercase; 1–5 (may be `[]` for a manually added cassette with unknown genre); catalog style (`post rock` with a space, `post-punk` with a hyphen, `lo-fi`) |
 | `year` | number \| omit | Release year |
