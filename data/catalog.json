@@ -282,7 +282,7 @@
     "year": 2020,
     "country": "Челябинск, Россия",
     "label": "Teenage Waste Records (Россия)",
-    "price": 600,
+    "price": 500,
     "listen": {
       "label": "bandcamp",
       "url": "https://porfavor.bandcamp.com/album/i"
@@ -528,6 +528,503 @@
       "url": "https://bookwar.bandcamp.com/album/-"
     },
     "image": "images/covers/6473157.jpg",
+    "review": null
+  },
+  {
+    "id": "10847493",
+    "title": "Ryan Garbes - Living Ether",
+    "discogs": "https://www.discogs.com/release/10847493-Ryan-Garbes-Living-Ether",
+    "genres": [
+      "experimental",
+      "synth-pop"
+    ],
+    "year": 2017,
+    "country": "Миннеаполис, США",
+    "label": "Post-Materialization Music (Россия)",
+    "price": 800,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://p-mm.bandcamp.com/album/pmm-cs-03-ryan-garbes-living-ether"
+    },
+    "image": "images/covers/10847493.jpg",
+    "review": null
+  },
+  {
+    "id": "13674068",
+    "title": "Гласность - Пиета",
+    "discogs": "https://www.discogs.com/release/13674068-Гласность-Пиета",
+    "genres": [
+      "synth-pop",
+      "synthwave"
+    ],
+    "year": 2019,
+    "country": "Москва, Россия",
+    "label": "Cruel Nature Records (Великобритания)",
+    "price": 1000,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://cruelnaturerecordings.bandcamp.com/album/piet"
+    },
+    "image": "images/covers/13674068.jpg",
+    "review": null
+  },
+  {
+    "id": "30293741",
+    "title": "Gravefrost - Songs Of The Cursed Flute",
+    "discogs": "https://www.discogs.com/release/30293741-Gravefrost-Songs-Of-The-Cursed-Flute",
+    "genres": [
+      "atmospheric black metal"
+    ],
+    "year": 2021,
+    "country": "Михайловск, Россия",
+    "label": "Slowsnow Records (Россия)",
+    "price": 1000,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://winterblackmetal.bandcamp.com/album/songs-of-the-cursed-flute"
+    },
+    "image": "images/covers/30293741.jpg",
+    "review": null
+  },
+  {
+    "id": "36512986",
+    "title": "Белый Персидский Кот - Посмертное охлаждение 12/14",
+    "discogs": "https://www.discogs.com/release/36512986-Белый-Персидский-Кот-Посмертное-охлаждение-1214",
+    "genres": [
+      "post-metal",
+      "ambient",
+      "depressive"
+    ],
+    "country": "Новосибирск, Россия",
+    "label": "Not On Label (Белый Персидский Кот Self-released) (Россия)",
+    "price": 400,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=0-u1AsLShMg"
+    },
+    "image": "images/covers/36512986.jpg",
+    "review": null
+  },
+  {
+    "id": "3529337",
+    "title": "Эскироль / Wormpig - Эскироль / Wormpig",
+    "discogs": "https://www.discogs.com/release/3529337-Эскироль-Wormpig-Эскироль-Wormpig",
+    "genres": [
+      "noise",
+      "power electronics"
+    ],
+    "year": 2010,
+    "country": "Россия",
+    "label": "Котлован, TWBW Records (Россия)",
+    "price": 500,
+    "listen": null,
+    "image": "images/covers/3529337.jpg",
+    "review": null
+  },
+  {
+    "id": "2270881",
+    "title": "Pope Joanna / Pop Culture Rape Victim - Split Cassette",
+    "discogs": "https://www.discogs.com/release/2270881-Pope-Joanna-PCRV-Split-Cassette",
+    "genres": [
+      "noise",
+      "experimental",
+      "drone"
+    ],
+    "year": 2010,
+    "country": "США",
+    "label": "Scrotum Records (Германия)",
+    "price": 900,
+    "listen": null,
+    "image": "images/covers/2270881.jpg",
+    "review": null
+  },
+  {
+    "id": "8415260",
+    "title": "Пурпурный Дядя - Agobi",
+    "discogs": "https://www.discogs.com/release/8415260-Пурпурный-Дядя-Agobi",
+    "genres": [
+      "noise",
+      "experimental"
+    ],
+    "year": 2016,
+    "country": "Россия",
+    "label": "Not On Label (Пурпурный Дядя Self-released) (Россия)",
+    "price": 500,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://prpluncl.bandcamp.com/album/agobi"
+    },
+    "image": "images/covers/8415260.jpg",
+    "review": null
+  },
+  {
+    "id": "10741222",
+    "title": "Cock Safari / One String Jim - Dolphin Purring",
+    "discogs": "https://www.discogs.com/release/10741222-Myjercall-Leashtins-One-String-Jim-Dolphin-Purring",
+    "genres": [
+      "drone",
+      "experimental",
+      "noise"
+    ],
+    "year": 2017,
+    "country": "Австралия",
+    "label": "Grog Pappy (Австралия)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://grogpappy.bandcamp.com/album/dolphin-purring"
+    },
+    "image": "images/covers/10741222.jpg",
+    "review": null
+  },
+  {
+    "id": "8007913",
+    "title": "Виталя И Огненный Ясир - Раздолье",
+    "discogs": "https://www.discogs.com/release/8007913-Виталя-И-Огненный-Ясир-Раздолье",
+    "genres": [
+      "lo-fi",
+      "punk",
+      "garage punk"
+    ],
+    "year": 2015,
+    "country": "Россия",
+    "label": "Soviet Deadman Tapes (Россия)",
+    "price": 300,
+    "listen": {
+      "label": "vk",
+      "url": "https://vk.ru/wall-32689944_7207"
+    },
+    "image": "images/covers/8007913.jpg",
+    "review": null
+  },
+  {
+    "id": "6980130",
+    "title": "Raf Spielman - Flies Of Winter",
+    "discogs": "https://www.discogs.com/release/6980130-Raf-Spielman-Flies-Of-Winter",
+    "genres": [
+      "experimental",
+      "folk"
+    ],
+    "year": 2015,
+    "country": "Портленд, США",
+    "label": "Babes In Arms (Великобритания)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://babesinarmsrecords.bandcamp.com/album/flies-of-winter"
+    },
+    "image": "images/covers/6980130.jpg",
+    "review": null
+  },
+  {
+    "id": "8296087",
+    "title": "The Zombiecops - Зомбикопс",
+    "discogs": "https://www.discogs.com/release/8296087-Зомбикопс-Зомбикопс",
+    "genres": [
+      "punk",
+      "garage punk"
+    ],
+    "year": 2014,
+    "country": "Великий Новгород, Россия",
+    "label": "Soviet Deadman Tapes (Россия)",
+    "price": 500,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=hRkNbMjj70s"
+    },
+    "image": "images/covers/8296087.jpg",
+    "review": null
+  },
+  {
+    "id": "13523213",
+    "title": "Путешествия Тёмы Баранова - Медицина И Здоровье",
+    "discogs": "https://www.discogs.com/release/13523213-Путешествия-Тёмы-Баранова-Медицина-И-Здоровье-",
+    "genres": [
+      "lo-fi",
+      "folk rock"
+    ],
+    "country": "Россия",
+    "label": "Not On Label (Путешествия Тёмы Баранова Self-released) (Россия)",
+    "price": 700,
+    "listen": {
+      "label": "vk",
+      "url": "https://vk.ru/music/playlist/-141656000_1_4fa9ead5b490b8552d"
+    },
+    "image": "images/covers/13523213.jpg",
+    "review": null
+  },
+  {
+    "id": "22475858",
+    "title": "Baruroth - Demo 2013",
+    "discogs": "https://www.discogs.com/release/22475858-Baruroth-Demo-2013",
+    "genres": [
+      "black metal"
+    ],
+    "year": 2014,
+    "country": "Беларусь",
+    "label": "Vomit Label (Беларусь)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://baruroth.bandcamp.com/album/2013"
+    },
+    "image": "images/covers/22475858.jpg",
+    "review": null
+  },
+  {
+    "id": "12475107",
+    "title": "Various - Gazelle Of Death: Потому Что Газель",
+    "discogs": "https://www.discogs.com/release/12475107-Various-Gazelle-Of-Death-Потому-Что-Газель",
+    "genres": [
+      "punk",
+      "garage punk",
+      "hardcore",
+      "new wave",
+      "post-punk"
+    ],
+    "year": 2018,
+    "country": "США / Россия",
+    "label": "Chickpea Records, Sadwave (США)",
+    "price": 600,
+    "listen": null,
+    "image": "images/covers/12475107.jpg",
+    "review": null
+  },
+  {
+    "id": "12348179",
+    "title": "KSDS - Out Of The Void",
+    "discogs": "https://www.discogs.com/release/12348179-KSDS-2-Out-Of-The-Void",
+    "genres": [
+      "abstract",
+      "experimental"
+    ],
+    "year": 2015,
+    "country": "Великобритания",
+    "label": "Babes In Arms (Великобритания)",
+    "price": 900,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://babesinarmsrecords.bandcamp.com/album/out-of-the-void"
+    },
+    "image": "images/covers/12348179.jpg",
+    "review": null
+  },
+  {
+    "id": "6920122",
+    "title": "Sadness - Danteferno",
+    "discogs": "https://www.discogs.com/release/6920122-Sadness-Danteferno",
+    "genres": [
+      "doom metal"
+    ],
+    "year": 1996,
+    "country": "Сион, Швейцария",
+    "label": "Желтая Студия (Россия)",
+    "price": 200,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=S7B0Sp8sKvw"
+    },
+    "image": "images/covers/6920122.jpg",
+    "review": null
+  },
+  {
+    "id": "5072047",
+    "title": "Circle Of Unexisted - Silly Gravesongs And Pathetic Ballads About Unexistent Being (Enhanced Edition)",
+    "discogs": "https://www.discogs.com/release/5072047-Circle-Of-Unexisted-Silly-Gravesongs-And-Pathetic-Ballads-About-Unexistent-Being-Enhanced-Edition",
+    "genres": [
+      "post-punk",
+      "post rock",
+      "krautrock",
+      "drone"
+    ],
+    "year": 2013,
+    "country": "Россия",
+    "label": "YouRocK, YAOP (Россия)",
+    "price": 900,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://circleofunexisted.bandcamp.com/album/silly-gravesongs-and-pathetic-ballads-about-unexistent-being-enhanced-edition"
+    },
+    "image": "images/covers/5072047.jpg",
+    "review": null
+  },
+  {
+    "id": "12344985",
+    "title": "Isis Moray - Echolia",
+    "discogs": "https://www.discogs.com/release/12344985-Isis-Moray-Echolia",
+    "genres": [
+      "synthwave"
+    ],
+    "year": 2018,
+    "country": "Великобритания",
+    "label": "Sunk Records (Великобритания)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://sunkrecords.bandcamp.com/album/echolia"
+    },
+    "image": "images/covers/12344985.jpg",
+    "review": null
+  },
+  {
+    "id": "8978569",
+    "title": "Jailbird - Sunrise",
+    "discogs": "https://www.discogs.com/release/8978569-Jailbird-5-Sunrise",
+    "genres": [
+      "post rock"
+    ],
+    "year": 2016,
+    "country": "Россия",
+    "label": "Bluedog Music, Drowning Polar Bears (Россия)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://jailbirdband.bandcamp.com/album/sunrise"
+    },
+    "image": "images/covers/8978569.jpg",
+    "review": null
+  },
+  {
+    "id": "21765778",
+    "title": "Various - Nullvierzig bis knapp zwei - mixtape",
+    "discogs": "https://www.discogs.com/release/21765778-Various-Nullvierzig-bis-knapp-zwei-mixtape",
+    "genres": [
+      "punk",
+      "garage punk"
+    ],
+    "year": 2017,
+    "country": "Германия",
+    "label": "Not On Label (Германия)",
+    "price": 500,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=MEqBuZJ2AWY"
+    },
+    "image": "images/covers/21765778.jpg",
+    "review": null
+  },
+  {
+    "id": "12745776",
+    "title": "K.F.C. / Obat Sakit Hati - Hiss / Indomie Selalu Menyembuhkan Patah Hatiku",
+    "discogs": "https://www.discogs.com/release/12745776-KFC-2-Obat-Sakit-Hati-Hiss-Indomie-Selalu-Menyembuhkan-Patah-Hatiku",
+    "genres": [
+      "punk",
+      "noise"
+    ],
+    "year": 2018,
+    "country": "Австралия / Индонезия",
+    "label": "Flapping Abouts (Австралия)",
+    "price": 400,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://flappingabouts.bandcamp.com/album/02-obat-sakit-hati-indomie-selalu-menyembuhkan-patah-hatiku"
+    },
+    "image": "images/covers/12745776.jpg",
+    "review": null
+  },
+  {
+    "id": "23479742",
+    "title": "Giblet Gusset - Buckeye Necropsy (Tannic Acid Redux)",
+    "discogs": "https://www.discogs.com/release/23479742-Giblet-Gusset-Buckeye-Necropsy-Tannic-Acid-Redux",
+    "genres": [
+      "noise",
+      "sound collage",
+      "sound poetry",
+      "musique concrète",
+      "free improvisation"
+    ],
+    "year": 2022,
+    "country": "Шеффилд, Великобритания",
+    "label": "Blue Spectrum Tapes (Великобритания)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://bluespectrumtapes.bandcamp.com/album/buckeye-necropsy-tannic-acid-redux"
+    },
+    "image": "images/covers/23479742.jpg",
+    "review": null
+  },
+  {
+    "id": "35593615",
+    "title": "Various - Антону \"Рокантину\" Бритову",
+    "discogs": "https://www.discogs.com/release/35593615-Various-Антону-Рокантину-Бритову",
+    "genres": [
+      "emo",
+      "screamo"
+    ],
+    "year": 2020,
+    "country": "Россия",
+    "label": "Maxima Culta (Россия)",
+    "price": 500,
+    "listen": null,
+    "image": "images/covers/35593615.jpg",
+    "review": null
+  },
+  {
+    "id": "sex-berlin-live-esg-2009",
+    "title": "Sex Berlin - live at ESG (30.10.2009)",
+    "discogs": null,
+    "genres": [
+      "avantgarde",
+      "improvisation"
+    ],
+    "year": 2009,
+    "country": "Россия",
+    "label": null,
+    "price": 500,
+    "listen": null,
+    "image": null,
+    "review": null
+  },
+  {
+    "id": "sex-berlin-live-cactus-cave",
+    "title": "Sex Berlin - live at Cactus cave (13.02.2010) / live at третий путь (03.12.2005)",
+    "discogs": null,
+    "genres": [
+      "avantgarde",
+      "improvisation"
+    ],
+    "year": 2010,
+    "country": "Россия",
+    "label": null,
+    "price": 500,
+    "listen": null,
+    "image": null,
+    "review": null
+  },
+  {
+    "id": "sex-berlin-film-mat",
+    "title": "Sex Berlin - фильм Всеволода Пудовкина Мать в музыкальном сопровождении Sex-Berlin (кинотеатр \"арт-кино\", 24.10.2008)",
+    "discogs": null,
+    "genres": [
+      "avantgarde",
+      "improvisation"
+    ],
+    "year": 2008,
+    "country": "Россия",
+    "label": null,
+    "price": 500,
+    "listen": null,
+    "image": null,
+    "review": null
+  },
+  {
+    "id": "spoiled-orange-merge-trilogy",
+    "title": "Spoiled Orange - Merge Trilogy",
+    "discogs": null,
+    "genres": [
+      "art rock",
+      "post rock",
+      "trip-hop"
+    ],
+    "country": "Россия",
+    "label": null,
+    "price": 500,
+    "listen": {
+      "label": "vk",
+      "url": "https://vk.ru/wall-138842458_41"
+    },
+    "image": "images/covers/spoiled-orange-merge-trilogy.jpg",
     "review": null
   }
 ]
