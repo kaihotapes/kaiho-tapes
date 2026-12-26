@@ -12,6 +12,8 @@ http://localhost:8080
 
 ## Синк каталога
 
+В чате Kilo: `/sync-catalog` (команда из `.kilo/command/sync-catalog.md`).
+
 Скилл агента: `.cursor/skills/sync-for-sale-catalog/`.
 
 Discogs collection folder `for sale` → цены из Notes (₽) → `data/catalog.json` + обложки в `images/covers/`.
