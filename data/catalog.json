@@ -166,7 +166,7 @@
     "year": 2016,
     "country": "Краснодар, Россия",
     "label": "Гусь Рекордс (Россия)",
-    "price": 600,
+    "price": 500,
     "listen": {
       "label": "вк",
       "url": "https://vk.ru/music/playlist/-6686742_84159229_206d3b6be661f0bf4c"
@@ -261,7 +261,7 @@
     "year": 1998,
     "country": "Турция",
     "label": "Sindoma Müzik, Orjin Müzik (Турция)",
-    "price": 600,
+    "price": 500,
     "listen": null,
     "image": "images/covers/12714656.jpg",
     "review": null
@@ -340,7 +340,7 @@
     "year": 2014,
     "country": "Черновцы, Украина",
     "label": ".aorte (Украина)",
-    "price": 700,
+    "price": 600,
     "listen": {
       "label": "bandcamp",
       "url": "https://southernradio.bandcamp.com/album/the-great-beauty"
@@ -422,7 +422,7 @@
     "year": 2022,
     "country": "Россия",
     "label": "City To City Records (Россия)",
-    "price": 600,
+    "price": 500,
     "listen": {
       "label": "bandcamp",
       "url": "https://kobra1312.bandcamp.com/album/rocknroll-annihilation"
@@ -726,7 +726,7 @@
     "year": 2015,
     "country": "Россия",
     "label": "Soviet Deadman Tapes (Россия)",
-    "price": 300,
+    "price": 400,
     "listen": {
       "label": "vk",
       "url": "https://vk.ru/wall-32689944_7207"
@@ -785,7 +785,7 @@
     ],
     "country": "Россия",
     "label": "Not On Label (Путешествия Тёмы Баранова Self-released) (Россия)",
-    "price": 700,
+    "price": 500,
     "listen": {
       "label": "vk",
       "url": "https://vk.ru/music/playlist/-141656000_1_4fa9ead5b490b8552d"
@@ -827,7 +827,7 @@
     "year": 2018,
     "country": "США / Россия",
     "label": "Chickpea Records, Sadwave (США)",
-    "price": 600,
+    "price": 500,
     "listen": null,
     "image": "images/covers/12475107.jpg",
     "review": null
@@ -904,7 +904,7 @@
     "year": 2018,
     "country": "Великобритания",
     "label": "Sunk Records (Великобритания)",
-    "price": 600,
+    "price": 700,
     "listen": {
       "label": "bandcamp",
       "url": "https://sunkrecords.bandcamp.com/album/echolia"
@@ -923,7 +923,7 @@
     "year": 2016,
     "country": "Россия",
     "label": "Bluedog Music, Drowning Polar Bears (Россия)",
-    "price": 600,
+    "price": 500,
     "listen": {
       "label": "bandcamp",
       "url": "https://jailbirdband.bandcamp.com/album/sunrise"
@@ -963,7 +963,7 @@
     "year": 2018,
     "country": "Австралия / Индонезия",
     "label": "Flapping Abouts (Австралия)",
-    "price": 400,
+    "price": 500,
     "listen": {
       "label": "bandcamp",
       "url": "https://flappingabouts.bandcamp.com/album/02-obat-sakit-hati-indomie-selalu-menyembuhkan-patah-hatiku"
@@ -986,7 +986,7 @@
     "year": 2022,
     "country": "Шеффилд, Великобритания",
     "label": "Blue Spectrum Tapes (Великобритания)",
-    "price": 600,
+    "price": 500,
     "listen": {
       "label": "bandcamp",
       "url": "https://bluespectrumtapes.bandcamp.com/album/buckeye-necropsy-tannic-acid-redux"
@@ -1080,6 +1080,261 @@
       "url": "https://vk.ru/wall-138842458_41"
     },
     "image": "images/covers/spoiled-orange-merge-trilogy.jpg",
+    "review": null
+  },
+  {
+    "id": "5363258",
+    "title": "Cyanide Bastard - Statika",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/5363258-Cyanide-Bastard-Statika",
+    "genres": [
+      "noise",
+      "harsh noise wall"
+    ],
+    "year": 2014,
+    "country": "Россия",
+    "label": "YouRock (Россия)",
+    "price": 600,
+    "listen": null,
+    "image": "images/covers/5363258.jpg",
+    "review": null
+  },
+  {
+    "id": "12000855",
+    "title": "Nakateem - Klix Betiplix",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/12000855-Nakateem-Klix-Betiplix",
+    "genres": [
+      "experimental",
+      "noise"
+    ],
+    "year": 2018,
+    "country": "Санкт-Петербург, Россия",
+    "label": "Post-Materialization Music (Россия)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://p-mm.bandcamp.com/album/klix-betiplix"
+    },
+    "image": "images/covers/12000855.jpg",
+    "review": null
+  },
+  {
+    "id": "8194998",
+    "title": "Vlubä - Arkarp",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/8194998-Vlubä-Arkarp",
+    "genres": [
+      "drone",
+      "noise"
+    ],
+    "year": 2008,
+    "country": "Аргентина",
+    "label": "Emerson Lake & Headache (Россия)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://deadcollector.bandcamp.com/album/arkarp"
+    },
+    "image": "images/covers/8194998.jpg",
+    "review": null
+  },
+  {
+    "id": "10462065",
+    "title": "Tilahun Gessesse - Tilahun Gessesse",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/10462065-Tilahun-Gessesse-Tilahun-Gessesse",
+    "genres": [
+      "ethio-jazz",
+      "soul"
+    ],
+    "year": 2017,
+    "country": "Аддис-Абеба, Эфиопия",
+    "label": "Post-Materialization Re-Search Tapes (Россия)",
+    "price": 800,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=CEhujSAiDmk"
+    },
+    "image": "images/covers/10462065.jpg",
+    "review": null
+  },
+  {
+    "id": "10976561",
+    "title": "宥清寺 - 宥清寺",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/10976561-宥清寺-宥清寺",
+    "genres": [
+      "field recording",
+      "religious"
+    ],
+    "year": 2017,
+    "country": "Киото, Япония",
+    "label": "Fougère (Франция)",
+    "price": 700,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://fougeremusique.bandcamp.com/album/-"
+    },
+    "image": "images/covers/10976561.jpg",
+    "review": null
+  },
+  {
+    "id": "6145377",
+    "title": "Daisoujou - II",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/6145377-Daisoujou-II",
+    "genres": [
+      "ambient",
+      "noise",
+      "field recording"
+    ],
+    "year": 2014,
+    "country": "Россия",
+    "label": "Unseen Force (США)",
+    "price": 700,
+    "listen": null,
+    "image": "images/covers/6145377.jpg",
+    "review": null
+  },
+  {
+    "id": "4803794",
+    "title": "Daisoujou - I",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/4803794-Daisoujou-I",
+    "genres": [
+      "noise",
+      "ambient",
+      "field recording"
+    ],
+    "year": 2013,
+    "country": "Россия",
+    "label": "Unseen Force (США)",
+    "price": 700,
+    "listen": {
+      "label": "youtube",
+      "url": "https://www.youtube.com/watch?v=g-8Q5tyXZak"
+    },
+    "image": "images/covers/4803794.jpg",
+    "review": null
+  },
+  {
+    "id": "10280922",
+    "title": "Mark & Robert - The Unreleased Sessions",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/10280922-Mark-Robert-The-Unreleased-Sessions",
+    "genres": [
+      "noise",
+      "experimental"
+    ],
+    "year": 2015,
+    "country": "США",
+    "label": "Kandahar Homedubs (США)",
+    "price": 1000,
+    "listen": null,
+    "image": "images/covers/10280922.jpg",
+    "review": null
+  },
+  {
+    "id": "23606627",
+    "title": "My Aprils - Путешествие К Центру Земли Или Как Я Провёл Это Лето",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/23606627-My-Aprils-Путешествие-К-Центру-Земли-Или-Как-Я-Провёл-Это-Л",
+    "genres": [
+      "emo",
+      "noise",
+      "punk",
+      "hardcore"
+    ],
+    "year": 2022,
+    "country": "Москва, Россия",
+    "label": "Polar Summer (Россия)",
+    "price": 2000,
+    "listen": {
+      "label": "вк",
+      "url": "https://vk.ru/wall-114678057_590"
+    },
+    "image": "images/covers/23606627.jpg",
+    "review": null
+  },
+  {
+    "id": "11587923",
+    "title": "The New Movement - Les Anti Préludes",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/11587923-The-New-Movement-2-Les-Anti-Préludes",
+    "genres": [
+      "abstract",
+      "noise",
+      "musique concrète"
+    ],
+    "year": 2018,
+    "country": "Швеция",
+    "label": "Post-Materialization Music (Россия)",
+    "price": 600,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://p-mm.bandcamp.com/album/les-anti-preludes"
+    },
+    "image": "images/covers/11587923.jpg",
+    "review": null
+  },
+  {
+    "id": "17683288",
+    "title": "Babyshit Sandwichez - R We Famous Yet?",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/17683288-Babyshit-Sandwichez-R-We-Famous-Yet",
+    "genres": [
+      "grindcore",
+      "noise",
+      "sludge metal"
+    ],
+    "year": 2021,
+    "country": "Милуоки, США",
+    "label": "Glass Jelly Souffle (Россия)",
+    "price": 500,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://glassjellysouffle.bandcamp.com/album/r-we-famous-yet"
+    },
+    "image": "images/covers/17683288.jpg",
+    "review": null
+  },
+  {
+    "id": "15141199",
+    "title": "Трупная вонь - Демо'15",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/15141199-Трупная-вонь-Демо15",
+    "genres": [
+      "noise",
+      "industrial",
+      "black metal"
+    ],
+    "year": 2016,
+    "country": "Россия",
+    "label": "Апломб Rec. (Россия)",
+    "price": 700,
+    "listen": null,
+    "image": "images/covers/15141199.jpg",
+    "review": null
+  },
+  {
+    "id": "29582917",
+    "title": "Назарбаев Террор Машин - Бақсы Сарыны",
+    "added": "2026-12-26",
+    "discogs": "https://www.discogs.com/release/29582917-НТМ-Бақсы-Сарыны",
+    "genres": [
+      "hardcore",
+      "punk"
+    ],
+    "year": 2024,
+    "country": "Казахстан",
+    "label": "Polar Summer (Россия)",
+    "price": 700,
+    "listen": {
+      "label": "bandcamp",
+      "url": "https://polarxsummer.bandcamp.com/album/--27"
+    },
+    "image": "images/covers/29582917.jpg",
     "review": null
   }
 ]
